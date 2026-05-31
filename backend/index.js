@@ -19,6 +19,8 @@ const isVercel = Boolean(process.env.VERCEL)
 const allowedOrigins = [
   process.env.CLIENT_URL,
   ...(process.env.CLIENT_URLS || '').split(','),
+  'https://full-stack-lms-p8f7.vercel.app',
+  'https://full-stack-lms-p8f7-abwnso58f-abdelrahman-s-projects4.vercel.app',
   'http://localhost:5173',
 ]
   .map((origin) => origin?.trim())
