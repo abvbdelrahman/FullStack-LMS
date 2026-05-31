@@ -15,6 +15,7 @@ import { handleStripeWebhook } from './controllers/stripeWebhookController.js'
 
 const app = express()
 const PORT = process.env.PORT || 5000
+const isVercel = Boolean(process.env.VERCEL)
 
 app.use(helmet())
 app.use(
@@ -40,6 +41,15 @@ app.get('/api/health', (req, res) => {
   res.json({ status: 'ok' })
 })
 
+app.use(async (req, res, next) => {
+  try {
+    await connectDB()
+    next()
+  } catch (err) {
+    next(err)
+  }
+})
+
 app.use('/api/auth', authRoutes)
 app.use('/api/courses', courseRoutes)
 app.use('/api/enrollments', enrollmentRoutes)
@@ -49,6 +59,8 @@ app.use('/api/orders', orderRoutes)
 
 app.use(errorHandler)
 
+export default app
+
 const start = async () => {
   await connectDB()
   app.listen(PORT, () => {
@@ -56,7 +68,9 @@ const start = async () => {
   })
 }
 
-start().catch((err) => {
-  console.error('Failed to start server:', err.message)
-  process.exit(1)
-})
+if (!isVercel) {
+  start().catch((err) => {
+    console.error('Failed to start server:', err.message)
+    process.exit(1)
+  })
+}
