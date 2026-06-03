@@ -38,16 +38,7 @@ const Course = ({ course }) => {
       <Link to={`/courses/${course.id}`} className="block">
         <div className="relative">
           <img src={course.image} alt={course.title} className="h-56 w-full object-cover" />
-          <button
-            type="button"
-            onClick={(e) => {
-              e.preventDefault()
-              addToCart(course)
-            }}
-            className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-full bg-white/90 backdrop-blur-sm transition hover:scale-110"
-            aria-label="Add to cart"
-          >
-          </button>
+         
         </div>
 
         <div className="p-5">
