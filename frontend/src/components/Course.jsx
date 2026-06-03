@@ -1,5 +1,4 @@
 import { FaStar } from 'react-icons/fa'
-import { FiHeart } from 'react-icons/fi'
 import { Link, useNavigate } from 'react-router-dom'
 import { useAuth } from '../hooks/useAuth'
 import { useCart } from '../hooks/useCart'
@@ -48,7 +47,6 @@ const Course = ({ course }) => {
             className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-full bg-white/90 backdrop-blur-sm transition hover:scale-110"
             aria-label="Add to cart"
           >
-            <FiHeart className="text-[#063B3B]" />
           </button>
         </div>
 
