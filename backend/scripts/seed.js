@@ -43,7 +43,8 @@ const seed = async () => {
     email: 'student@knowledgepulse.com',
     password: 'password123',
     role: 'student',
-    avatar: 'https://randomuser.me/api/portraits/men/75.jpg',
+    avatar:
+      "data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 fill=%27%230A3D3D%27/%3E%3Ctext x=%2750%27 y=%2750%27 font-family=%27Arial,Helvetica,sans-serif%27 font-size=%2740%27 fill=%27%23ffffff%27 text-anchor=%27middle%27 dominant-baseline=%27central%27%3EDS%3C/text%3E%3C/svg%3E",
   })
 
   const instructor = await User.create({
@@ -51,7 +52,8 @@ const seed = async () => {
     email: 'instructor@knowledgepulse.com',
     password: 'password123',
     role: 'instructor',
-    avatar: 'https://randomuser.me/api/portraits/women/44.jpg',
+    avatar:
+      "data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 fill=%27%230A5C52%27/%3E%3Ctext x=%2750%27 y=%2750%27 font-family=%27Arial,Helvetica,sans-serif%27 font-size=%2740%27 fill=%27%23ffffff%27 text-anchor=%27middle%27 dominant-baseline=%27central%27%3EDI%3C/text%3E%3C/svg%3E",
   })
 
   const student = await User.create({
@@ -59,7 +61,8 @@ const seed = async () => {
     email: 'salman@knowledgepulse.com',
     password: 'password123',
     role: 'student',
-    avatar: 'https://randomuser.me/api/portraits/men/32.jpg',
+    avatar:
+      "data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 fill=%27%23063B3B%27/%3E%3Ctext x=%2750%27 y=%2750%27 font-family=%27Arial,Helvetica,sans-serif%27 font-size=%2740%27 fill=%27%23ffffff%27 text-anchor=%27middle%27 dominant-baseline=%27central%27%3ES%3C/text%3E%3C/svg%3E",
   })
 
   const courseDocs = await Course.insertMany(

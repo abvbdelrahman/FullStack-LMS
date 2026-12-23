@@ -12,7 +12,8 @@ const Nav = () => {
   const [mobileOpen, setMobileOpen] = useState(false)
 
   const avatarSrc =
-    user?.avatar || 'https://randomuser.me/api/portraits/men/75.jpg'
+    user?.avatar ||
+    "data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 fill=%27%230A5C52%27/%3E%3Ccircle cx=%2750%27 cy=%2738%27 r=%2716%27 fill=%27%23ffffff%27/%3E%3Cpath d=%27M20 88c0-16 13-26 30-26s30 10 30 26z%27 fill=%27%23ffffff%27/%3E%3C/svg%3E"
 
   return (
     <nav className="bg-[#DDE7E4] px-6 md:px-16 py-4" aria-label="Main navigation">
