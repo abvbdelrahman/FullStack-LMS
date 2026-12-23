@@ -44,6 +44,11 @@ stripe listen --forward-to localhost:5000/api/webhooks/stripe
 
 Copy the printed `whsec_...` value into `backend/.env` as `STRIPE_WEBHOOK_SECRET`.
 
+## Demo data
+
+The catalogue, the lesson titles and the instructors are sample content written for this demo.
+The instructors are fictional; no real person or company is represented.
+
 ## Demo Accounts
 
 | Email | Password |
