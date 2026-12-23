@@ -8,17 +8,21 @@ import { searchCoursesPage } from "../api/courses";
 
 const categories = [
   "All Courses",
-  "Project Manager",
-  "UX/UI Design",
-  "Digital Marketing",
-  "Data Scientist",
+  "Frontend",
+  "Backend",
+  "Databases",
+  "Security",
+  "Testing",
+  "Deployment",
 ];
 
 const filterTerms = {
-  "project manager": ["project management", "project manager", "agile", "scrum"],
-  "ux/ui design": ["ui/ux", "ux", "ui", "design", "user interface"],
-  "digital marketing": ["marketing", "digital marketing", "seo", "strategy"],
-  "data scientist": ["data science", "data scientist", "machine learning", "python", "analytics"],
+  frontend: ["react", "frontend", "vite", "interface"],
+  backend: ["node", "express", "backend", "rest"],
+  databases: ["mongodb", "mongoose", "postgresql", "prisma", "database"],
+  security: ["auth", "security", "sessions", "tokens"],
+  testing: ["testing", "test", "quality"],
+  deployment: ["deployment", "vercel", "devops", "deploying"],
 };
 
 const CoursesSection = ({ color }) => {
@@ -115,7 +119,7 @@ const CoursesSection = ({ color }) => {
   return (
     <div className={`mt-16 rounded-2xl p-6 shadow-sm ${color}`}>
       <h1 className="font-bold text-3xl text-[#063B3B]">
-        Launch a new career in as little as 6 months
+        Courses built around real projects
       </h1>
 
       {searchQuery && (

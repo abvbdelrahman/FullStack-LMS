@@ -54,8 +54,8 @@ const Footer = () => {
           </h2>
 
           <p className="text-gray-600 mt-4 leading-7">
-            Join now to receive personalized recommendations
-            from the full Coursera catalog.
+            Get new courses and lesson notes in your inbox.
+            No spam, and you can unsubscribe at any time.
           </p>
 
           <form onSubmit={handleNewsletter} className="flex flex-col sm:flex-row items-center justify-center mt-8 gap-3">
@@ -87,9 +87,8 @@ const Footer = () => {
               </Link>
 
               <p className="text-gray-300 leading-7 max-w-xs text-sm">
-                Join now to receive personalized
-                recommendations from the full
-                Coursera catalog.
+                A small learning platform built with
+                React, Node.js and MongoDB.
               </p>
 
               {/* Social Icons */}

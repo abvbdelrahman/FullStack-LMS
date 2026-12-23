@@ -5,6 +5,10 @@ import { useCart } from '../hooks/useCart'
 import { enrollInCourse } from '../api/enrollments'
 import { ApiError } from '../api/client'
 
+const formatReviews = (count = 0) =>
+  count >= 1000 ? `${(count / 1000).toFixed(1)}k` : String(count)
+
+
 const Course = ({ course }) => {
   const { isAuthenticated } = useAuth()
   const { addToCart } = useCart()
@@ -63,7 +67,9 @@ const Course = ({ course }) => {
         <div className="flex items-center gap-1 text-sm text-[#063B3B]">
           <FaStar className="text-yellow-400" />
           <span className="font-medium">{course.rating}</span>
-          <span className="text-gray-400">({Math.round((course.reviews || 0) / 1000)}k reviews)</span>
+          <span className="text-gray-400">
+            ({formatReviews(course.reviews)} reviews)
+          </span>
         </div>
         <button
           type="button"

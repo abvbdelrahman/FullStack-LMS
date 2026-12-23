@@ -15,7 +15,7 @@ const Home = () => {
           search={true}
           title='knowledgepulse'
           subtitle='knowledge meets innovation'
-          description='This platform simplicity belies its powerful capabilities. It offers a user-friendly interface, making it easy for learners to navigate and access a wide range of courses. Whether you are a beginner or an experienced professional, this platform provides the tools and resources you need to succeed in your learning journey.'
+          description='A small learning platform built around real projects. Each course walks through the same steps a working developer takes: read the lesson, build the feature, then ship it. Browse the catalogue, enrol with a demo account, and track your progress as you go.'
         />
         <Companies color={`bg-white`} />
         <CoursesSection color={`bg-[#DDE7E4]`} />
